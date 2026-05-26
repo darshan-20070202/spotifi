@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Spotifi - Your personal music streaming experience. Listen to your favorite tracks with a beautiful, modern interface.">
+    <title>Spotifi — Music for Everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <svg viewBox="0 0 48 48" width="40" height="40" class="logo-icon">
+                <circle cx="24" cy="24" r="24" fill="#1DB954"/>
+                <path d="M34.4 21.8c-5.7-3.4-15.1-3.7-20.5-2.1-.9.3-1.8-.2-2.1-1.1-.3-.9.2-1.8 1.1-2.1 6.3-1.9 16.7-1.5 23.3 2.4.8.5 1.1 1.5.6 2.3-.5.7-1.5 1-2.4.6zm-.3 4.7c-.4.6-1.3.8-1.9.4-4.8-2.9-12-3.8-17.7-2.1-.7.2-1.5-.2-1.7-.9-.2-.7.2-1.5.9-1.7 6.4-1.9 14.4-.9 20 2.4.6.4.8 1.3.4 1.9zm-2.2 4.5c-.3.5-1 .7-1.6.4-4.2-2.5-9.4-3.1-15.6-1.7-.6.1-1.2-.2-1.3-.8-.1-.6.2-1.2.8-1.3 6.8-1.6 12.6-.9 17.3 1.9.5.3.7 1.1.4 1.5z" fill="white"/>
+            </svg>
+            <span class="logo-text">Spotifi</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active" data-page="home" id="nav-home">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                    <path d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33zm-2-1.732a3 3 0 0 1 3 0l7.5 4.33a2 2 0 0 1 1 1.732V21a1 1 0 0 1-1 1h-6.5a1 1 0 0 1-1-1v-6h-3v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.577a2 2 0 0 1 1-1.732l7.5-4.33z"/>
+                </svg>
+                <span>Home</span>
+            </a>
+            <a href="#" class="nav-item" data-page="search" id="nav-search">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                    <path d="M10.533 1.279c-5.18 0-9.407 4.14-9.407 9.279s4.226 9.279 9.407 9.279c2.234 0 4.29-.77 5.907-2.058l4.353 4.353a1 1 0 1 0 1.414-1.414l-4.344-4.344a9.157 9.157 0 0 0 2.077-5.816c0-5.14-4.226-9.28-9.407-9.28zm-7.407 9.28c0-4.006 3.302-7.28 7.407-7.28s7.407 3.274 7.407 7.28-3.302 7.279-7.407 7.279-7.407-3.273-7.407-7.28z"/>
+                </svg>
+                <span>Search</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-library">
+            <div class="library-header">
+                <div class="library-title">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                        <path d="M3 22a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v18a1 1 0 0 1-1 1zM15.5 2.134A1 1 0 0 0 14 3v18a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6.464a1 1 0 0 0-.5-.866l-6-3.464zM9 2a1 1 0 0 0-1 1v18a1 1 0 1 0 2 0V3a1 1 0 0 0-1-1z"/>
+                    </svg>
+                    <span>Your Library</span>
+                </div>
+            </div>
+
+            <div class="library-playlists" id="library-playlists">
+                <div class="playlist-card" data-playlist="liked" id="playlist-liked">
+                    <div class="playlist-card-cover liked-gradient">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="white">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                    <div class="playlist-card-info">
+                        <span class="playlist-card-name">Liked Songs</span>
+                        <span class="playlist-card-meta">Playlist • 9 songs</span>
+                    </div>
+                </div>
+                <div class="playlist-card" data-playlist="tamil-hits" id="playlist-tamil-hits">
+                    <div class="playlist-card-cover tamil-gradient">
+                        <span class="playlist-emoji">🎵</span>
+                    </div>
+                    <div class="playlist-card-info">
+                        <span class="playlist-card-name">Tamil Hits</span>
+                        <span class="playlist-card-meta">Playlist • 7 songs</span>
+                    </div>
+                </div>
+                <div class="playlist-card" data-playlist="chill-vibes" id="playlist-chill-vibes">
+                    <div class="playlist-card-cover chill-gradient">
+                        <span class="playlist-emoji">🌙</span>
+                    </div>
+                    <div class="playlist-card-info">
+                        <span class="playlist-card-name">Chill Vibes</span>
+                        <span class="playlist-card-meta">Playlist • 5 songs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content" id="main-content">
+        <!-- Top Bar -->
+        <header class="topbar" id="topbar">
+            <div class="topbar-nav">
+                <button class="topbar-btn" id="btn-back" aria-label="Go back">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M15.957 2.793a1 1 0 0 1 0 1.414L8.164 12l7.793 7.793a1 1 0 1 1-1.414 1.414L5.336 12l9.207-9.207a1 1 0 0 1 1.414 0z"/>
+                    </svg>
+                </button>
+                <button class="topbar-btn" id="btn-forward" aria-label="Go forward">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M8.043 2.793a1 1 0 0 0 0 1.414L15.836 12l-7.793 7.793a1 1 0 1 0 1.414 1.414L18.664 12 9.457 2.793a1 1 0 0 0-1.414 0z"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="topbar-actions">
+                <button class="topbar-btn premium-btn" id="btn-premium">Explore Premium</button>
+                <button class="topbar-btn avatar-btn" id="btn-avatar">
+                    <div class="avatar">D</div>
+                </button>
+            </div>
+        </header>
+
+        <!-- Home Page -->
+        <section class="page page-home active" id="page-home">
+            <!-- Hero Gradient -->
+            <div class="hero-gradient" id="hero-gradient"></div>
+
+            <div class="page-content">
+                <h1 class="greeting" id="greeting">Good Afternoon</h1>
+
+                <!-- Quick Access Grid -->
+                <div class="quick-access" id="quick-access">
+                    <!-- Filled by JS -->
+                </div>
+
+                <!-- Featured Section -->
+                <section class="content-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Made for You</h2>
+                        <a href="#" class="section-link" id="link-show-all">Show all</a>
+                    </div>
+                    <div class="card-row" id="card-row-featured">
+                        <!-- Filled by JS -->
+                    </div>
+                </section>
+
+                <!-- Recently Played -->
+                <section class="content-section">
+                    <div class="section-header">
+                        <h2 class="section-title">Recently Played</h2>
+                    </div>
+                    <div class="card-row" id="card-row-recent">
+                        <!-- Filled by JS -->
+                    </div>
+                </section>
+
+                <!-- All Songs -->
+                <section class="content-section">
+                    <div class="section-header">
+                        <h2 class="section-title">All Songs</h2>
+                    </div>
+                    <div class="songs-list" id="songs-list-home">
+                        <!-- Filled by JS -->
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- Search Page -->
+        <section class="page page-search" id="page-search">
+            <div class="page-content">
+                <h1 class="page-title">Search</h1>
+                <div class="search-wrapper">
+                    <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M10.533 1.279c-5.18 0-9.407 4.14-9.407 9.279s4.226 9.279 9.407 9.279c2.234 0 4.29-.77 5.907-2.058l4.353 4.353a1 1 0 1 0 1.414-1.414l-4.344-4.344a9.157 9.157 0 0 0 2.077-5.816c0-5.14-4.226-9.28-9.407-9.28zm-7.407 9.28c0-4.006 3.302-7.28 7.407-7.28s7.407 3.274 7.407 7.28-3.302 7.279-7.407 7.279-7.407-3.273-7.407-7.28z"/>
+                    </svg>
+                    <input type="text" class="search-input" id="search-input" placeholder="What do you want to listen to?" autocomplete="off">
+                </div>
+
+                <div class="browse-categories" id="browse-categories">
+                    <h2 class="section-title">Browse all</h2>
+                    <div class="categories-grid">
+                        <div class="category-card" style="background: linear-gradient(135deg, #E13300, #E8115B);" id="cat-tamil">
+                            <span class="category-name">Tamil</span>
+                        </div>
+                        <div class="category-card" style="background: linear-gradient(135deg, #7358FF, #1E3264);" id="cat-chill">
+                            <span class="category-name">Chill</span>
+                        </div>
+                        <div class="category-card" style="background: linear-gradient(135deg, #1DB954, #006450);" id="cat-bollywood">
+                            <span class="category-name">Bollywood</span>
+                        </div>
+                        <div class="category-card" style="background: linear-gradient(135deg, #E8115B, #7D1128);" id="cat-party">
+                            <span class="category-name">Party</span>
+                        </div>
+                        <div class="category-card" style="background: linear-gradient(135deg, #2D46B9, #509BF5);" id="cat-indie">
+                            <span class="category-name">Indie</span>
+                        </div>
+                        <div class="category-card" style="background: linear-gradient(135deg, #E91429, #DC148C);" id="cat-romance">
+                            <span class="category-name">Romance</span>
+                        </div>
+                        <div class="category-card" style="background: linear-gradient(135deg, #477D95, #1B3B4B);" id="cat-focus">
+                            <span class="category-name">Focus</span>
+                        </div>
+                        <div class="category-card" style="background: linear-gradient(135deg, #E1118B, #FF6437);" id="cat-discover">
+                            <span class="category-name">Discover</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="search-results" id="search-results" style="display:none;">
+                    <h2 class="section-title">Search Results</h2>
+                    <div class="songs-list" id="songs-list-search">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Playlist Page -->
+        <section class="page page-playlist" id="page-playlist">
+            <div class="playlist-hero" id="playlist-hero">
+                <div class="playlist-hero-gradient" id="playlist-hero-gradient"></div>
+                <div class="playlist-hero-content">
+                    <div class="playlist-hero-cover" id="playlist-hero-cover"></div>
+                    <div class="playlist-hero-info">
+                        <span class="playlist-type">PLAYLIST</span>
+                        <h1 class="playlist-name" id="playlist-name">Liked Songs</h1>
+                        <p class="playlist-desc" id="playlist-desc">Your favorite tracks, all in one place.</p>
+                        <div class="playlist-meta" id="playlist-meta">
+                            <span class="playlist-owner">Darsh</span>
+                            <span class="playlist-dot">•</span>
+                            <span class="playlist-count" id="playlist-count">9 songs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="playlist-controls">
+                <button class="play-all-btn" id="btn-play-all" aria-label="Play all">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="black">
+                        <path d="M7.05 3.606l13.49 7.788a.7.7 0 010 1.212L7.05 20.394A.7.7 0 016 19.788V4.212a.7.7 0 011.05-.606z"/>
+                    </svg>
+                </button>
+                <button class="shuffle-btn" id="btn-shuffle" aria-label="Shuffle">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                        <path d="M13.151 5.013l-3.63 3.63a1 1 0 01-1.414-1.414l3.63-3.63a5.025 5.025 0 017.109 0l.349.349.349-.349a5.025 5.025 0 017.109 7.109l-7.812 7.812a1 1 0 01-1.414-1.414l7.812-7.812a3.025 3.025 0 00-4.28-4.28l-1.057 1.056a1 1 0 01-1.414 0l-1.057-1.057a3.025 3.025 0 00-4.28 0z"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="playlist-tracks">
+                <div class="tracks-header">
+                    <span class="track-num">#</span>
+                    <span class="track-title-header">TITLE</span>
+                    <span class="track-album-header">ALBUM</span>
+                    <span class="track-duration-header">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                            <path d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2zm0 18c-4.411 0-8-3.589-8-8s3.589-8 8-8 8 3.589 8 8-3.589 8-8 8zm1-8.414V7a1 1 0 10-2 0v5a1 1 0 00.293.707l3 3a1 1 0 101.414-1.414L13 11.586z"/>
+                        </svg>
+                    </span>
+                </div>
+                <div class="tracks-body" id="playlist-tracks-body">
+                    <!-- Filled by JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Now Playing Bar -->
+    <footer class="now-playing-bar" id="now-playing-bar">
+        <div class="now-playing-left">
+            <div class="now-playing-cover" id="np-cover">
+                <img src="" alt="Album cover" id="np-cover-img">
+            </div>
+            <div class="now-playing-info">
+                <span class="np-title" id="np-title">Select a song</span>
+                <span class="np-artist" id="np-artist">—</span>
+            </div>
+            <button class="np-like-btn" id="np-like-btn" aria-label="Like">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="now-playing-center">
+            <div class="player-controls">
+                <button class="control-btn" id="btn-shuffle-player" aria-label="Shuffle">
+                    <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+                        <path d="M13.151 5.013l-.763.763a4.025 4.025 0 00-5.59-.052L2.193 10.33a1 1 0 01-1.414-1.414L5.384 4.31a6.025 6.025 0 018.38.09l.773-.773a.5.5 0 01.854.353V7.5a.5.5 0 01-.5.5h-3.52a.5.5 0 01-.354-.854l2.134-2.133zM2.849 10.987l.763-.763a4.025 4.025 0 005.59.052l4.605-4.605a1 1 0 011.414 1.414l-4.605 4.606a6.025 6.025 0 01-8.38-.09l-.773.773A.5.5 0 01.61 12V8.48a.5.5 0 01.5-.5h3.52a.5.5 0 01.354.854L2.849 10.987z"/>
+                    </svg>
+                </button>
+                <button class="control-btn" id="btn-prev" aria-label="Previous">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M6 4a1 1 0 012 0v7.586l8.293-8.293A1 1 0 0118 4v16a1 1 0 01-1.707.707L8 12.414V20a1 1 0 01-2 0V4z"/>
+                    </svg>
+                </button>
+                <button class="control-btn play-btn" id="btn-play" aria-label="Play">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" class="icon-play">
+                        <path d="M7.05 3.606l13.49 7.788a.7.7 0 010 1.212L7.05 20.394A.7.7 0 016 19.788V4.212a.7.7 0 011.05-.606z"/>
+                    </svg>
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" class="icon-pause" style="display:none;">
+                        <path d="M5.7 3a.7.7 0 00-.7.7v16.6a.7.7 0 00.7.7h2.6a.7.7 0 00.7-.7V3.7a.7.7 0 00-.7-.7H5.7zm10 0a.7.7 0 00-.7.7v16.6a.7.7 0 00.7.7h2.6a.7.7 0 00.7-.7V3.7a.7.7 0 00-.7-.7h-2.6z"/>
+                    </svg>
+                </button>
+                <button class="control-btn" id="btn-next" aria-label="Next">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M18 4a1 1 0 00-2 0v7.586L7.707 3.293A1 1 0 006 4v16a1 1 0 001.707.707L16 12.414V20a1 1 0 002 0V4z"/>
+                    </svg>
+                </button>
+                <button class="control-btn" id="btn-repeat" aria-label="Repeat">
+                    <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+                        <path d="M0 4.75A3.75 3.75 0 013.75 1h8.5A3.75 3.75 0 0116 4.75v5a3.75 3.75 0 01-3.75 3.75H9.81l1.22 1.22a.75.75 0 11-1.06 1.06l-2.5-2.5a.75.75 0 010-1.06l2.5-2.5a.75.75 0 111.06 1.06L9.81 12h2.44a2.25 2.25 0 002.25-2.25v-5a2.25 2.25 0 00-2.25-2.25h-8.5A2.25 2.25 0 001.5 4.75v5A2.25 2.25 0 003.75 12H5v1.5H3.75A3.75 3.75 0 010 9.75v-5z"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="progress-container">
+                <span class="time-elapsed" id="time-elapsed">0:00</span>
+                <div class="progress-bar-wrapper" id="progress-bar-wrapper">
+                    <div class="progress-bar" id="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                        <div class="progress-handle" id="progress-handle"></div>
+                    </div>
+                </div>
+                <span class="time-total" id="time-total">0:00</span>
+            </div>
+        </div>
+
+        <div class="now-playing-right">
+            <button class="control-btn" id="btn-queue" aria-label="Queue">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M15 15H3v-2h12v2zm0-8H3v2h12V7zM3 13h8v-2H3v2zm14 2V7l6 4-6 4z"/>
+                </svg>
+            </button>
+            <button class="control-btn" id="btn-volume-icon" aria-label="Volume">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="icon-volume-high">
+                    <path d="M12.5 4.16l-4.72 3.54A1 1 0 017.18 8H4a1 1 0 00-1 1v6a1 1 0 001 1h3.18a1 1 0 01.6.2l4.72 3.54a.5.5 0 00.8-.4V4.56a.5.5 0 00-.8-.4zM15.44 8.22a1 1 0 011.42-.04 6.5 6.5 0 010 9.64 1 1 0 01-1.38-1.46 4.5 4.5 0 000-6.68 1 1 0 01-.04-1.46zm2.83-2.83a1 1 0 011.41 0c4.37 4.37 4.37 11.46 0 15.83a1 1 0 01-1.41-1.42 9.23 9.23 0 000-13A1 1 0 0118.27 5.4z"/>
+                </svg>
+            </button>
+            <div class="volume-bar-wrapper" id="volume-bar-wrapper">
+                <div class="volume-bar" id="volume-bar">
+                    <div class="volume-fill" id="volume-fill"></div>
+                    <div class="volume-handle" id="volume-handle"></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Hidden Audio Element -->
+    <audio id="audio-player" preload="auto"></audio>
+
+    <script src="app.js"></script>
+</body>
+</html>
